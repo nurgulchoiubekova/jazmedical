@@ -1,0 +1,6 @@
+{
+  "name": "Жаз Медикал",
+  "description": "Современный медицинский центр в Бишкеке: профессиональные врачи, высокоточное УЗИ, ЭКГ, Холтер и заботливый подход к вашему здоровью.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
